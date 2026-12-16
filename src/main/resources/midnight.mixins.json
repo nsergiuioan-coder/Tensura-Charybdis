@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "local.midnight.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BossMixin", "LivingQueryMixin"
+  ],
+  "client": ["DebugMixin","PickMixin"], "injectors": {
+    "defaultRequire": 1
+  }
+}
+
+
+

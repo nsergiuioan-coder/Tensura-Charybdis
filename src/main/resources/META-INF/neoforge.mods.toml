@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Private local addon"
+[[mods]]
+modId="midnight"
+version="1.0.0"
+displayName="Charybdis • Midnight"
+description="""A sixty-block animated Charybdis, segmented combat hitboxes and a phased encounter for Tensura: Reincarnated."""
+[[dependencies.midnight]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.midnight]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.midnight]]
+modId="tensura"
+type="required"
+versionRange="[2.0.1.5]"
+ordering="AFTER"
+side="BOTH"
+[[mixins]]
+config="midnight.mixins.json"
