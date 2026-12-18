@@ -6,6 +6,8 @@ An unofficial addon for [Tensura: Reincarnated](https://modrinth.com/mod/tensura
 
 *Captured in Minecraft with Complementary Unbound shaders. Shaders are optional.*
 
+[Download Charybdis 1.0.0](https://github.com/nsergiuioan-coder/Tensura-Charybdis/releases/download/v1.0.0/midnight-charybdis-1.0.0.jar) · [SHA-256](https://github.com/nsergiuioan-coder/Tensura-Charybdis/releases/download/v1.0.0/SHA256.txt) · [Release notes](https://github.com/nsergiuioan-coder/Tensura-Charybdis/releases/tag/v1.0.0)
+
 ## Compatibility
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · Tensura 2.0.1.5 · Java 21
