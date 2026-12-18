@@ -39,3 +39,9 @@ Create `run/mods` and place the dependency JARs there. On Linux or macOS, use `.
 ## Credits
 
 The model adapts the Charybdis design from *That Time I Got Reincarnated as a Slime*. The base encounter and its effects come from Tensura: Reincarnated. This is an independent fan project.
+
+## License
+
+[All Rights Reserved (ARR)](LICENSE) · © 2026 blockaggio. This notice covers only the author’s original contributions. Third-party works remain subject to their own terms.
+
+The [original 1.0.0 build](https://github.com/nsergiuioan-coder/Tensura-Charybdis/tree/f2a0e4fc990a37c83b20fcff9f5a984c69d25303) used the placeholder “Private local addon” in its metadata. The current source uses the same license label as Modrinth.

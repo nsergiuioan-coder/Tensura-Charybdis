@@ -1,6 +1,6 @@
 modLoader="javafml"
 loaderVersion="[4,)"
-license="Private local addon"
+license="All rights reserved"
 [[mods]]
 modId="midnight"
 version="1.0.0"
